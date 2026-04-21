@@ -1,4 +1,4 @@
-package com.entrep.dto;
+package com.entrep.atss.dto;
 
 import lombok.Getter;
 import lombok.Setter;
